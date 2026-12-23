@@ -15,8 +15,8 @@
     "web-vitals": "^1.1.2"
   },
   "scripts": {
-    "docs": "react-scripts build && rm -rf docs && mv build docs",
-    "docs-git": "react-scripts build && rm -rf docs && mv build docs && git add docs && git commit -m 'New build to production' && git push",
+    "docs": "react-scripts build && node -e \"const fs=require('fs'); fs.rmSync('docs',{recursive:true,force:true}); fs.renameSync('build','docs')\"",
+    "docs-git": "npm run docs && git add docs && git commit -m 'New build to production' && git push",
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
