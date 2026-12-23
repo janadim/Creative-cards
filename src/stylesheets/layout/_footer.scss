@@ -1,47 +1,31 @@
 .footer {
-  background-color: $white-three;
+  background-color: $white-four;
   display: flex;
   justify-content: space-between;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
   border: 1px solid $white-two;
-  height: 20%;
-  @media (min-width: 768px) {
-    flex-direction: row;
-    height: 80px;
-    padding-left: 41px;
-  }
+  box-sizing: border-box;
+  height: 32px;
+  min-height: 32px;
+  padding: 0 12px;
   &--small {
-    font-size: 14px;
-    line-height: 20px;
+    font-size: 10px;
+    line-height: 14px;
     color: rgb(207, 206, 206);
-    padding-top: 18px;
-
-    @media (min-width: 768px) {
-      padding-top: 0;
-    }
   }
   &--logo {
     display: flex;
-    flex-direction: column;
-    justify-content: space-around;
+    flex-direction: row;
     align-items: center;
-    @media (min-width: 768px) {
-      flex-direction: row;
-    }
+    gap: 4px;
     &__name {
       color: rgb(156, 165, 162);
-      font-size: 14px;
+      font-size: 10px;
       font-style: italic;
     }
     &__icon {
-      margin-top: 12px;
-      width: 25px;
-      @media (min-width: 768px) {
-        padding: 10px 40px 10px 0;
-        margin-top: 0;
-        width: 70px;
-      }
+      width: 16px;
     }
   }
 }
